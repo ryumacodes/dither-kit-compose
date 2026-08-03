@@ -27,7 +27,11 @@ jobs:
           :sample:shared:compileKotlinDesktop
           :sample:androidApp:assembleDebug
       - name: Validate local Maven publications
-        run: ./gradlew :dither-kit-compose:publishToMavenLocal
+        run: >-
+          ./gradlew :dither-kit-compose:publishToMavenLocal
+          -PVERSION_NAME=0.1.0-ci
+          -Dmaven.repo.local=${{ runner.temp }}/m2
+          --no-configuration-cache
 
   ios:
     runs-on: macos-latest

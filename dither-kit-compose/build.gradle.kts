@@ -52,7 +52,6 @@ kotlin {
 mavenPublishing {
     publishToMavenCentral()
     signAllPublications()
-    coordinates(group.toString(), "dither-kit-compose", version.toString())
 
     pom {
         name = "Dither Kit Compose"
