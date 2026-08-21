@@ -2,7 +2,7 @@
 kotlin = "2.4.10"
 compose = "1.11.1"
 compose-material3 = "1.9.0"
-spotless = "8.8.0"
+spotless = "8.10.0"
 maven-publish = "0.37.0"
 agp = "9.3.0"
 androidx-activity = "1.12.4"
